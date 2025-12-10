@@ -1,0 +1,48 @@
+.body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #301b52;
+  margin: 0;
+}
+
+.form {
+  background: #f4f3f3;
+  padding: 56px 36px 69px;
+  border-radius: 20px;
+}
+
+.form_h {
+  color: #301b52;
+  text-align: center;
+}
+
+.form_input {
+  padding: 8px 15px;
+  border-radius: 20px;
+  margin-bottom: 18px;
+  border: 1px solid #828282;
+}
+
+.login_btn {
+  background: #301b52;
+  color: white;
+  border: none;
+  padding: 5px 20px;
+  border-radius: 20px;
+  margin-right: 16px;
+}
+.signup_btn {
+  background: #db0916;
+  color: white;
+  border: none;
+  padding: 5px 17px;
+  border-radius: 20px;
+  margin-left: 16px;
+}
+
+.signup_btn:hover,
+.login_btn:hover {
+  cursor: pointer;
+}
